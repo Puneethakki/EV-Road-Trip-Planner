@@ -1,0 +1,29 @@
+{
+    "mcpServers": {
+        "openchargemap": {
+            "type": "http",
+            "url": "https://openchargemap.caseyjhand.com/mcp",
+            "tools": [
+                "*"
+            ]
+        },
+
+        "tomtom": {
+            "type": "http",
+            "url": "https://mcp.tomtom.com/maps",
+            "headers": {
+                "tomtom-api-key": "${TOMTOM_API_KEY}"
+            },
+            "tools": [
+                "*"
+            ]
+        },
+        "google_maps": {
+            "type": "http",
+            "url": "https://mapscodeassist.googleapis.com/mcp",
+            "tools": [
+                "*"
+            ]
+        }
+    }
+}

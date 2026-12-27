@@ -1,0 +1,121 @@
+
+PROJECT: EV Charging and Road-Trip Planner
+
+SUPPORTED CORRIDOR:
+Bengaluru to Mysuru
+
+TOTAL SAMPLE DISTANCE:
+145 km
+
+DATA TYPE:
+Fictional sample dataset for demonstration.
+
+=====================================
+VEHICLE INFORMATION
+=====================================
+
+Vehicle: EV Model A
+Battery Capacity: 40 kWh
+Maximum Range: 300 km
+Connector: CCS2
+Energy Consumption: 0.15 kWh/km
+
+Vehicle: EV Model B
+Battery Capacity: 60 kWh
+Maximum Range: 400 km
+Connector: CCS2
+Energy Consumption: 0.16 kWh/km
+
+=====================================
+CHARGING STATIONS
+=====================================
+
+STATION ID: ST01
+
+Name: Electronic City Charger
+Location: Bengaluru
+Distance: 25 km
+Charging Power: 60 kW
+Connector: CCS2
+Mock Availability: Available
+Number of Chargers: 4
+
+-------------------------------------
+
+STATION ID: ST02
+
+Name: Ramanagara EV Hub
+Location: Ramanagara
+Distance: 55 km
+Charging Power: 30 kW
+Connector: CCS2
+Mock Availability: Busy
+Number of Chargers: 2
+
+-------------------------------------
+
+STATION ID: ST03
+
+Name: Mandya Charging Point
+Location: Mandya
+Distance: 100 km
+Charging Power: 50 kW
+Connector: CCS2
+Mock Availability: Available
+Number of Chargers: 3
+
+-------------------------------------
+
+STATION ID: ST04
+
+Name: Mysuru EV Station
+Location: Mysuru
+Distance: 145 km
+Charging Power: 60 kW
+Connector: CCS2
+Mock Availability: Unavailable
+Number of Chargers: 2
+
+=====================================
+CONNECTOR INFORMATION
+=====================================
+
+CCS2:
+DC fast charging connector.
+
+TYPE 2:
+AC charging connector.
+
+CHADEMO:
+DC fast charging connector.
+
+=====================================
+CHARGING TIME CALCULATION
+=====================================
+
+Charging time in hours =
+Energy required in kWh / Charger power in kW.
+
+Example:
+
+Energy required: 30 kWh
+Charger power: 60 kW
+
+Charging time: 0.5 hours
+Charging time: 30 minutes.
+
+Actual charging time may vary due to
+charging losses and battery limitations.
+
+=====================================
+PROJECT RESTRICTIONS
+=====================================
+
+1. Only support Bengaluru to Mysuru.
+2. Only recommend listed stations.
+3. Never invent station information.
+4. Do not provide live traffic information.
+5. Do not claim mock availability is live.
+6. Do not invent vehicle specifications.
+7. Do not recommend stations outside the dataset.
+8. Clearly explain when information is unavailable.

@@ -1,0 +1,8 @@
+
+streamlit
+folium
+streamlit-folium
+python-dotenv
+groq
+chromadb
+mcp>=1.9.0,<2.0.0
